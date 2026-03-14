@@ -1,0 +1,8 @@
+cat > .gitignore << 'EOF'
+venv/
+__pycache__/
+*.pyc
+mlruns/
+mlflow_churn.db
+*.db
+EOF
